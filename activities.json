@@ -1,7 +1,73 @@
 {
-  "last_updated": "2026-12-12T00:01:59.241654Z",
+  "last_updated": "2026-12-12T22:51:13.653928Z",
   "activity_count": 200,
   "activities": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 18129104,
+        "id_str": "18129104",
+        "resource_state": 1
+      },
+      "name": "Random PPTC Xmas tree run",
+      "distance": 16154.1,
+      "moving_time": 5354,
+      "elapsed_time": 7283,
+      "total_elevation_gain": 116.8,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Strava App",
+      "tags": [],
+      "id": 21321382791,
+      "id_str": "21321382791",
+      "start_date": "2026-12-12T13:28:49Z",
+      "start_date_local": "2026-12-12T08:28:49Z",
+      "timezone": "(GMT-05:00) America/New_York",
+      "utc_offset": -18000.0,
+      "location_city": null,
+      "location_state": null,
+      "location_country": null,
+      "achievement_count": 2,
+      "kudos_count": 32,
+      "comment_count": 0,
+      "athlete_count": 9,
+      "photo_count": 0,
+      "map": {
+        "id": "a21321382791",
+        "summary_polyline": "ivhwFvisbMkJuDkAu@WFaAi@uCiAcAUs@e@CHoCoAkAS{@u@WFaBaA{A[eBm@u@g@o@Cy@k@iDkA[[UDkAq@k@@IWsCqAGYu@Sk@J_@]qAc@Wa@mAKc@TMKgAAq@UgCIiBFOWo@OD]GQCgBRa@Gg@_AFu@KoLSaBNgAx@cCtEsAvAi@hAgAjA]HGZiBbCqAxAeEhHkAfAW`AgBjCoDzDgDbFyGrIuAzBoDzD}DtFs@f@e@bAm@l@qAtBs@l@mDrFIr@bAxC?xAf@rCJ^p@YX\\HpCj@|@AvA`@j@r@LN]KURK^y@Ae@n@i@n@yANw@RKfA}Br@Sb@f@DZSxATXp@X`@t@hBd@Nz@l@bAJxA~@^k@jBh@WXJ\\Ek@bAItAPf@bBd@Mf@[w@k@Dy@cAgAa@{BeBcCyC[h@?NKA_@v@IYWf@]PiAWc@N_Ak@qCgEeA]oAyBcDeBSe@sAu@aByA?Wz@sBLu@^o@^Id@uBHqAUe@cBoAg@mAw@yAgCmA]y@rAeEf@a@f@qBd@y@bA}B@a@r@oBy@cCo@}@qDcDwCqASi@Zy@zBoCrAi@|AiAnGkDnCu@~A}@nC}@fAs@l@KZ[|By@Xa@x@SbBkAx@MfAk@P[`@AjFaCRHz@q@xCkA~@q@hBk@bCyAtDwAhAw@XI~@t@j@kApA_AtCgAXHt@[LKN_At@o@t@VjBHFTjBV~@O`@@ALeAkA?KbABNJz@Bj@JnAbAl@e@LsAKrAWh@DLxD?rBKLJb@CEFrA?HP`@F|@U`AC^N~@K`AAHTnAJt@MHF|BKtA{DNiAx@eBNiAT_@bAsE?_@|@iBVURBt@oAZiANyAr@{ALOPBCOTUTBp@_@rAoAAUN?vAqAh@]p@K|A{AT@lBu@b@q@fA{@^q@~BMZgAdCuAbA_AzCkBl@b@hCvAj@PnEzCzBnAh@LlAfAdCtAtAf@`@b@xDpBbD`C~BjAP`@XB~@jAlA`@\\x@R?|AfATb@?Tt@Cj@|@rDtB~@hA|@j@^n@tBhAfCtBLXr@`@yB`FsAzDJf@Oh@jAzA?TY\\wBhF}@dDiDrIDa@LHiFzM{BnEQ|Aa@rAYZy@rBcBu@WUyA[g@a@uHcC_DcBqAU[LOSkAc@",
+        "resource_state": 2
+      },
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": "g33740636",
+      "start_latlng": [
+        40.681006,
+        -73.994993
+      ],
+      "end_latlng": [
+        40.681885,
+        -73.996007
+      ],
+      "average_speed": 3.017,
+      "max_speed": 11.36,
+      "has_heartrate": false,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": false,
+      "elev_high": 43.7,
+      "elev_low": 2.3,
+      "upload_id": 22494417403,
+      "upload_id_str": "22494417403",
+      "external_id": "7AE870F7-97B1-42F5-80D2-C799EE9E8D4D-activity.fit",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 2,
+      "has_kudoed": false
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -13604,72 +13670,6 @@
       "from_accepted_tag": false,
       "pr_count": 26,
       "total_photo_count": 2,
-      "has_kudoed": false
-    },
-    {
-      "resource_state": 2,
-      "athlete": {
-        "id": 18129104,
-        "id_str": "18129104",
-        "resource_state": 1
-      },
-      "name": "Prospect",
-      "distance": 9677.4,
-      "moving_time": 2868,
-      "elapsed_time": 3028,
-      "total_elevation_gain": 83.6,
-      "type": "Run",
-      "sport_type": "Run",
-      "workout_type": null,
-      "device_name": "Strava App",
-      "tags": [],
-      "id": 17271736537,
-      "id_str": "17271736537",
-      "start_date": "2026-02-03T12:28:20Z",
-      "start_date_local": "2026-02-03T07:28:20Z",
-      "timezone": "(GMT-05:00) America/New_York",
-      "utc_offset": -18000.0,
-      "location_city": null,
-      "location_state": null,
-      "location_country": null,
-      "achievement_count": 20,
-      "kudos_count": 31,
-      "comment_count": 0,
-      "athlete_count": 1,
-      "photo_count": 0,
-      "map": {
-        "id": "a17271736537",
-        "summary_polyline": "klfwFp}obMBSGIBMCIRUBSNY^iAJMJa@Tg@x@eCHODg@FOLOVs@N[Tw@PYf@aAXcAd@aA\\wALO?IEIJSZ_B@o@Hy@V[JS`D]dB@n@Nb@Rf@\\zAhBp@l@|BjATP`A|@xA|AhArBt@vBFX`AfCTd@n@`AjAdAd@TZHl@Bf@E\\IRMt@w@h@kALaAH]D}@PkAl@aBnA{AR[bAmC@M\\k@RMd@i@p@[ZGBKAIMCOKKW]wAUi@_@k@{@s@m@_@YKg@[cAgAo@kAM]SWi@]c@MoBU}@Yu@_@_@a@u@yAk@{B@qAF[@[DWEcBQw@?MIa@Ea@CuA@WH_@n@aBfAe@n@Qd@WXCtAm@VGDGLCxA}@RGVUjCqAv@CbALb@An@Qv@_@\\IdAi@d@SrAYdA?bBZ~@XrBjAv@p@VJr@bAx@xALJTj@~@xD?h@D\\?JDN?VXfCRx@?RL\\DVb@fANRZp@h@~@^d@Zf@t@zAb@fC?jAEf@Ov@a@p@MHAH[Zc@PWLw@Pm@Bc@IS?_@IUMq@KYAUGm@Be@L[Pc@`@ULOLU^mAzAi@Te@HEF]FcABk@AaDMc@?WDc@a@_@yA[w@U[aAcAaDoBQQOa@QOk@kAWWe@Ys@OOIQ@oAQkAk@EISIc@e@Yk@EW]gASiA?{@B]AUFi@@{@G]C_@IQA]Kq@GcAHs@?QLSPm@?QKO]BKCoA?YFYAi@Ls@VKLYDaBt@oA`@YPmAb@qAt@yAhB_@Z{@dCGZw@bBQRm@\\QDiBCa@DQDURQBMJ_@JGFy@@WMg@KCGFIb@\\h@Fx@OfAi@\\Kr@Gn@Bf@CHGXK`@_@Zi@ZmAb@{@BMP_@p@eAJIt@eADCF@@H]Ti@z@i@l@y@|A_@tAIPMLKZe@l@SJoC@y@^eAb@]Fm@Ii@Qw@_@o@a@WKQ?EE@IeAB_@Lg@X_@d@Sf@ITIbA@d@Ht@F^Vj@Z`@r@d@~Av@pCxCPHHLDAr@`@NRp@NfBVPf@Fr@?f@Ed@Oz@Yt@AFDTCFIDEFKh@GDOb@CTW`@EZYt@CLIHOXKFGTKTERYn@ERKH]jAMTERa@`AGTKRSr@S^CNSXAPOVUx@Yh@AF",
-        "resource_state": 2
-      },
-      "trainer": false,
-      "commute": false,
-      "manual": false,
-      "private": false,
-      "visibility": "everyone",
-      "flagged": false,
-      "gear_id": "g27219538",
-      "start_latlng": [
-        40.671177,
-        -73.979968
-      ],
-      "end_latlng": [
-        40.671189,
-        -73.980107
-      ],
-      "average_speed": 3.374,
-      "max_speed": 6.02,
-      "has_heartrate": false,
-      "heartrate_opt_out": false,
-      "display_hide_heartrate_option": false,
-      "elev_high": 50.8,
-      "elev_low": 19.4,
-      "upload_id": 18367814628,
-      "upload_id_str": "18367814628",
-      "external_id": "02D360CB-7728-4F1F-865E-0349C65BC241-activity.fit",
-      "from_accepted_tag": false,
-      "pr_count": 7,
-      "total_photo_count": 0,
       "has_kudoed": false
     }
   ]
